@@ -13,7 +13,7 @@ Ta repozitorij vsebuje izobraževalno aplikacijo **AvtoKatalog (NavigationShowca
 Če ste našli varnostno ranljivost, jo prosim **ne objavljajte javno** (npr. kot javni Issue). Prijavite jo zasebno:
 
 - prek zavihka **Security → Report a vulnerability** na tem repozitoriju (GitHub Private Vulnerability Reporting), ali
-- po e-pošti: **vas.email@example.com**
+- po e-pošti: **rene.remskar@tscng.org**
 
 V prijavi navedite:
 
