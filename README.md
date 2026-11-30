@@ -43,15 +43,14 @@ V tej nalogi sem naredil demonstracijsko aplikacijo **AvtoKatalog**, ki prikazuj
 | **O aplikaciji** | naziv, različica, avtor in opis aplikacije | `MaterialAlertDialogBuilder` |
 
 ## Zaslonske slike aplikacije
-
-<img width="200" src="docs/screenshots/01_domov.png" />
-<img width="200" src="docs/screenshots/02_predal.png" />
-<img width="200" src="docs/screenshots/03_zavihki.png" />
-<img width="200" src="docs/screenshots/04_mreza.png" />
-<img width="200" src="docs/screenshots/05_kontekstni_meni.png" />
-<img width="200" src="docs/screenshots/06_podrobnosti.png" />
-<img width="200" src="docs/screenshots/07_obrazec.png" />
-<img width="200" src="docs/screenshots/08_nastavitve.png" />
+<img width="200" height="411" alt="Slika1" src="https://github.com/user-attachments/assets/7ad9b3d0-b1e2-4cb2-93cf-f8c44f9b4fd1" />
+<img width="200" height="411" alt="Slika2" src="https://github.com/user-attachments/assets/27a1ed15-c7d8-4a91-80b8-0e05d4d63f2b" />
+<img width="200" height="411" alt="Slika3" src="https://github.com/user-attachments/assets/185fb53d-1cd6-41a6-b292-7c1bdde3cd08" />
+<img width="200" height="411" alt="Slika4" src="https://github.com/user-attachments/assets/2a7ae004-6cb6-4ee4-be0a-ddacaa9f103e" />
+<img width="200" height="411" alt="Slika5" src="https://github.com/user-attachments/assets/97f67afb-e7ae-4ed4-8f4b-cbc17bc9243d" />
+<img width="200" height="411" alt="Slika6" src="https://github.com/user-attachments/assets/f60e0d0c-5aed-44e9-a5da-93adfcc00ae5" />
+<img width="200" height="411" alt="Slika7" src="https://github.com/user-attachments/assets/31d09c8b-9d0d-44a3-adcd-da5e832c46cf" />
+<img width="200" height="411" alt="Slika8" src="https://github.com/user-attachments/assets/eeb3321c-5d5e-4cfe-823f-ebc003f18364" />
 
 ## Tehnologije
 
