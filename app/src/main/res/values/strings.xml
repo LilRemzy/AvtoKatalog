@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AvtoKatalog</string>
+
+    <!-- Splošno -->
+    <string name="odpri_predal">Odpri navigacijski predal</string>
+    <string name="zapri_predal">Zapri navigacijski predal</string>
+    <string name="kategorije_avtomobilov">Kategorije avtomobilov</string>
+    <string name="priljubljeno">Priljubljeno</string>
+    <string name="rezultati_iskanja">Rezultati iskanja</string>
+    <string name="naslov_podrobnosti">Podrobnosti avtomobila</string>
+    <string name="naslov_dodaj">Dodaj avtomobil</string>
+    <string name="naslov_uredi">Uredi avtomobil</string>
+    <string name="nastavitve">Nastavitve</string>
+    <string name="o_aplikaciji">O aplikaciji</string>
+    <string name="domov">Domov</string>
+    <string name="deli_aplikacijo">Deli aplikacijo</string>
+    <string name="nav_header_podnaslov">Katalog avtomobilov</string>
+    <string name="opis_slike">Slika avtomobila</string>
+    <string name="opis_logotipa">Logotip aplikacije</string>
+    <string name="opis_dodaj">Dodaj nov avtomobil</string>
+    <string name="prazen_seznam">Ni najdenih avtomobilov.</string>
+
+    <!-- Kategorije -->
+    <string name="kat_limuzine">Limuzine</string>
+    <string name="kat_suv">SUV-ji</string>
+    <string name="kat_elektricni">Električni</string>
+    <string-array name="kategorije">
+        <item>@string/kat_limuzine</item>
+        <item>@string/kat_suv</item>
+        <item>@string/kat_elektricni</item>
+    </string-array>
+
+    <!-- Domači zaslon -->
+    <string name="domov_naslov">Dobrodošli v AvtoKatalogu</string>
+    <string name="domov_opis">Pregledujte, dodajajte in urejajte avtomobile po kategorijah. Izberite kategorijo ali si oglejte priporočene modele.</string>
+    <string name="domov_kategorije">Kategorije</string>
+    <string name="domov_priporoceno">Priporočeni avtomobili</string>
+
+    <!-- Meni z možnostmi -->
+    <string name="meni_iskanje">Iskanje</string>
+    <string name="iskanje_namig">Išči po nazivu ali opisu</string>
+    <string name="meni_dodaj">Dodaj avtomobil</string>
+    <string name="meni_razvrsti">Razvrsti</string>
+    <string name="razvrsti_naziv_asc">Naziv (A–Ž)</string>
+    <string name="razvrsti_naziv_desc">Naziv (Ž–A)</string>
+    <string name="razvrsti_cena_asc">Cena (naraščajoče)</string>
+    <string name="razvrsti_cena_desc">Cena (padajoče)</string>
+    <string name="razvrsti_letnik">Letnik (najnovejši najprej)</string>
+    <string-array name="sort_options">
+        <item>@string/razvrsti_naziv_asc</item>
+        <item>@string/razvrsti_naziv_desc</item>
+        <item>@string/razvrsti_cena_asc</item>
+        <item>@string/razvrsti_cena_desc</item>
+        <item>@string/razvrsti_letnik</item>
+    </string-array>
+    <string name="meni_samo_priljubljene">Samo priljubljene</string>
+    <string name="meni_mreza">Mrežni prikaz</string>
+    <string name="meni_seznam">Seznamski prikaz</string>
+
+    <!-- Kontekstni meni -->
+    <string name="ctx_uredi">Uredi</string>
+    <string name="ctx_deli">Deli</string>
+    <string name="ctx_izbrisi">Izbriši</string>
+    <string name="ctx_priljubljeno">Priljubljeno</string>
+    <string name="ctx_kopiraj">Kopiraj</string>
+    <string name="dodaj_med_priljubljene">Dodaj med priljubljene</string>
+    <string name="odstrani_iz_priljubljenih">Odstrani iz priljubljenih</string>
+
+    <!-- Podrobnosti -->
+    <string name="dodatni_podatki">Dodatni podatki</string>
+    <string name="podatek_kategorija">Kategorija: %1$s</string>
+    <string name="podatek_letnik">Letnik: %1$d</string>
+    <string name="podatek_moc">Moč: %1$d kW</string>
+    <string name="podatek_pogon">Pogon: %1$s</string>
+    <string name="podatek_cena">Okvirna cena: %1$s</string>
+    <string name="opis_naslov">Opis</string>
+    <string name="deli_zadeva">Avtomobil iz AvtoKataloga</string>
+    <string name="deli_besedilo">%1$s – %2$s\nKategorija: %3$s, letnik %4$d, moč %5$d kW, %6$s\n\n%7$s</string>
+    <string name="deli_prek">Deli prek</string>
+    <string name="deli_aplikacija_besedilo">Preizkusite aplikacijo AvtoKatalog – katalog avtomobilov!</string>
+
+    <!-- Obrazec -->
+    <string name="hint_naziv">Naziv (znamka in model)</string>
+    <string name="hint_podnaslov">Podnaslov</string>
+    <string name="oznaka_kategorija">Kategorija</string>
+    <string name="oznaka_pogon">Vrsta pogona</string>
+    <string name="pogon_bencin">Bencin</string>
+    <string name="pogon_dizel">Dizel</string>
+    <string name="pogon_hibrid">Hibrid</string>
+    <string name="pogon_elektrika">Elektrika</string>
+    <string name="hint_letnik">Letnik</string>
+    <string name="hint_moc">Moč (kW)</string>
+    <string name="hint_cena">Okvirna cena (€)</string>
+    <string name="hint_opis">Daljši opis</string>
+    <string name="cb_priporoceno">Priporočen avtomobil (prikaži v vrtiljaku)</string>
+    <string name="gumb_shrani">Shrani</string>
+    <string name="napaka_obvezno">To polje je obvezno</string>
+    <string name="napaka_letnik">Vnesite veljaven letnik (1900–2100)</string>
+    <string name="napaka_moc">Vnesite veljavno moč (večjo od 0)</string>
+    <string name="napaka_cena">Vnesite veljavno ceno</string>
+    <string name="sporocilo_napaka_vnos">Popravite označena polja.</string>
+    <string name="sporocilo_shranjeno">Avtomobil je shranjen.</string>
+
+    <!-- Sporočila in pogovorna okna -->
+    <string name="kopirano">Kopirano v odložišče.</string>
+    <string name="dodano_priljubljeno">Dodano med priljubljene.</string>
+    <string name="odstranjeno_priljubljeno">Odstranjeno iz priljubljenih.</string>
+    <string name="avto_izbrisan">Avtomobil je izbrisan.</string>
+    <string name="izbris_naslov">Brisanje avtomobila</string>
+    <string name="izbris_sporocilo">Ali res želite izbrisati »%1$s«?</string>
+    <string name="izbrisi">Izbriši</string>
+    <string name="preklici">Prekliči</string>
+    <string name="ok">V redu</string>
+
+    <!-- Nastavitve -->
+    <string name="nast_tema">Tema aplikacije</string>
+    <string name="tema_svetla">Svetla</string>
+    <string name="tema_temna">Temna</string>
+    <string name="tema_sistemska">Sistemska</string>
+    <string name="nast_pisava">Velikost pisave</string>
+    <string name="pisava_majhna">Majhna</string>
+    <string name="pisava_srednja">Srednja</string>
+    <string name="pisava_velika">Velika</string>
+    <string name="nast_prikaz">Privzet prikaz: mreža (izklopljeno = seznam)</string>
+    <string name="nast_razvrscanje">Privzeto razvrščanje</string>
+    <string name="nastavitev_shranjena">Nastavitev je shranjena.</string>
+
+    <!-- O aplikaciji -->
+    <string name="o_verzija">Različica: %1$s</string>
+    <string name="o_avtor">Avtor: Rene Remskar</string>
+    <string name="o_opis">AvtoKatalog je izobraževalna aplikacija za pregledovanje, dodajanje, urejanje, iskanje in deljenje avtomobilov po kategorijah. Podatki so okvirni in namenjeni predstavitvi.</string>
+</resources>

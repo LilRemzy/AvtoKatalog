@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_domov"
+            android:icon="@drawable/ic_home"
+            android:title="@string/domov" />
+        <item
+            android:id="@+id/nav_limuzine"
+            android:icon="@drawable/ic_car"
+            android:title="@string/kat_limuzine" />
+        <item
+            android:id="@+id/nav_suv"
+            android:icon="@drawable/ic_car"
+            android:title="@string/kat_suv" />
+        <item
+            android:id="@+id/nav_elektricni"
+            android:icon="@drawable/ic_car"
+            android:title="@string/kat_elektricni" />
+        <item
+            android:id="@+id/nav_priljubljeno"
+            android:icon="@drawable/ic_favorite"
+            android:title="@string/priljubljeno" />
+    </group>
+    <group android:id="@+id/skupina_ostalo">
+        <item
+            android:id="@+id/nav_nastavitve"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/nastavitve" />
+        <item
+            android:id="@+id/nav_deli"
+            android:icon="@drawable/ic_share"
+            android:title="@string/deli_aplikacijo" />
+        <item
+            android:id="@+id/nav_o_aplikaciji"
+            android:icon="@drawable/ic_info"
+            android:title="@string/o_aplikaciji" />
+    </group>
+</menu>

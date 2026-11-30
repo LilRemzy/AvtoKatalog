@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_uredi"
+        android:title="@string/ctx_uredi" />
+    <item
+        android:id="@+id/ctx_deli"
+        android:title="@string/ctx_deli" />
+    <item
+        android:id="@+id/ctx_izbrisi"
+        android:title="@string/ctx_izbrisi" />
+    <item
+        android:id="@+id/ctx_priljubljeno"
+        android:title="@string/ctx_priljubljeno" />
+    <item
+        android:id="@+id/ctx_kopiraj"
+        android:title="@string/ctx_kopiraj" />
+</menu>

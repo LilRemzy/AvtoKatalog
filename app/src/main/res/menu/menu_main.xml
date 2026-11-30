@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/meni_iskanje"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+    <item
+        android:id="@+id/action_toggle_view"
+        android:icon="@drawable/ic_view_grid"
+        android:title="@string/meni_mreza"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="@string/meni_dodaj"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/meni_razvrsti"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_naziv_asc"
+                    android:title="@string/razvrsti_naziv_asc" />
+                <item
+                    android:id="@+id/sort_naziv_desc"
+                    android:title="@string/razvrsti_naziv_desc" />
+                <item
+                    android:id="@+id/sort_cena_asc"
+                    android:title="@string/razvrsti_cena_asc" />
+                <item
+                    android:id="@+id/sort_cena_desc"
+                    android:title="@string/razvrsti_cena_desc" />
+                <item
+                    android:id="@+id/sort_letnik"
+                    android:title="@string/razvrsti_letnik" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_filter_priljubljene"
+        android:checkable="true"
+        android:title="@string/meni_samo_priljubljene"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/nastavitve"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/o_aplikaciji"
+        app:showAsAction="never" />
+</menu>
