@@ -1,7 +1,11 @@
 package com.example.avtokatalog;
 
 import android.content.Intent;
+import android.content.res.Configuration;
+import android.graphics.Color;
 import android.os.Bundle;
+import android.text.SpannableString;
+import android.text.style.ForegroundColorSpan;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -96,6 +100,25 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
             }
         });
 
+        tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
+            @Override
+            public void onTabSelected(TabLayout.Tab tab) {
+                if (nacin != NACIN_ZAVIHKI) {
+                    prikaziZavihke(tab.getPosition());
+                }
+            }
+
+            @Override
+            public void onTabUnselected(TabLayout.Tab tab) {}
+
+            @Override
+            public void onTabReselected(TabLayout.Tab tab) {
+                if (nacin != NACIN_ZAVIHKI) {
+                    prikaziZavihke(tab.getPosition());
+                }
+            }
+        });
+
         // Vrtiljak
         carousel.setLayoutManager(new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
 
@@ -115,8 +138,8 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
                     drawer.closeDrawer(GravityCompat.START);
                 } else if (iskanjeItem != null && iskanjeItem.isActionViewExpanded()) {
                     iskanjeItem.collapseActionView();
-                } else if (nacin != NACIN_DOMOV) {
-                    prikaziDomov();
+                } else if (nacin != NACIN_ZAVIHKI) {
+                    prikaziZavihke(0);
                 } else {
                     setEnabled(false);
                     getOnBackPressedDispatcher().onBackPressed();
@@ -125,13 +148,13 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         });
 
         // Obnovitev stanja (npr. po rotaciji)
-        int shranjenNacin = savedInstanceState == null ? NACIN_DOMOV : savedInstanceState.getInt("nacin");
-        if (shranjenNacin == NACIN_ZAVIHKI) {
-            prikaziZavihke(savedInstanceState.getInt("zavihek"));
+        int shranjenNacin = savedInstanceState == null ? NACIN_ZAVIHKI : savedInstanceState.getInt("nacin", NACIN_ZAVIHKI);
+        if (shranjenNacin == NACIN_DOMOV) {
+            prikaziDomov();
         } else if (shranjenNacin == NACIN_SEZNAM && savedInstanceState.getBoolean("priljubljene")) {
             prikaziSeznam(true);
         } else {
-            prikaziDomov();
+            prikaziZavihke(savedInstanceState == null ? 0 : savedInstanceState.getInt("zavihek", 0));
         }
     }
 
@@ -157,7 +180,7 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         nacin = NACIN_DOMOV;
         domovLayout.setVisibility(View.VISIBLE);
         viewPager.setVisibility(View.GONE);
-        tabLayout.setVisibility(View.GONE);
+        tabLayout.setVisibility(View.VISIBLE);
         seznamContainer.setVisibility(View.GONE);
         nastaviNaslov(getString(R.string.app_name));
         nav.setCheckedItem(R.id.nav_domov);
@@ -180,7 +203,7 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         nacin = NACIN_SEZNAM;
         domovLayout.setVisibility(View.GONE);
         viewPager.setVisibility(View.GONE);
-        tabLayout.setVisibility(View.GONE);
+        tabLayout.setVisibility(View.VISIBLE);
         seznamContainer.setVisibility(View.VISIBLE);
         getSupportFragmentManager().beginTransaction()
                 .replace(R.id.list_container, AvtoListFragment.nov(null, samoPriljubljene))
@@ -308,6 +331,34 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         return true;
     }
 
+    @Override
+    public boolean onPrepareOptionsMenu(Menu menu) {
+        obarvajMeni(menu);
+        return super.onPrepareOptionsMenu(menu);
+    }
+
+    private void obarvajMeni(Menu menu) {
+        if (menu == null) {
+            return;
+        }
+        boolean jeTemna = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                == Configuration.UI_MODE_NIGHT_YES;
+        int barva = jeTemna ? Color.WHITE : Color.BLACK;
+
+        for (int i = 0; i < menu.size(); i++) {
+            MenuItem item = menu.getItem(i);
+            if (item.hasSubMenu()) {
+                obarvajMeni(item.getSubMenu());
+            }
+            CharSequence title = item.getTitle();
+            if (title != null && title.length() > 0) {
+                SpannableString s = new SpannableString(title.toString());
+                s.setSpan(new ForegroundColorSpan(barva), 0, s.length(), 0);
+                item.setTitle(s);
+            }
+        }
+    }
+
     private void spremeniIskanje(String besedilo) {
         iskanje = besedilo == null ? "" : besedilo.trim();
         if (nacin == NACIN_DOMOV && !iskanje.isEmpty()) {
@@ -334,6 +385,8 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         int r = Math.max(0, Math.min(prefs.razvrscanje(), sortIds.length - 1));
         menu.findItem(sortIds[r]).setChecked(true);
         menu.findItem(R.id.action_filter_priljubljene).setChecked(prefs.samoPriljubljene());
+
+        obarvajMeni(menu);
     }
 
     @Override

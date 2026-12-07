@@ -15,18 +15,23 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="?attr/colorPrimary"
+            app:layout_scrollFlags="scroll|enterAlways|snap"
+            app:popupTheme="@style/Theme.AvtoKatalog.PopupMenu"
             app:title="@string/app_name" />
 
         <com.google.android.material.tabs.TabLayout
             android:id="@+id/tab_layout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:visibility="gone"
+            android:background="?attr/colorPrimary"
+            android:visibility="visible"
+            app:layout_scrollFlags="scroll|enterAlways|snap"
             app:tabGravity="fill"
-            app:tabIndicatorColor="@android:color/white"
+            app:tabIndicatorColor="@color/accent"
+            app:tabIndicatorHeight="3dp"
             app:tabMode="fixed"
             app:tabSelectedTextColor="@android:color/white"
-            app:tabTextColor="#B3FFFFFF" />
+            app:tabTextColor="#CCFFFFFF" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <include layout="@layout/content_main" />
